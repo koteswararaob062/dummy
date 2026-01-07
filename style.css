@@ -1,0 +1,19 @@
+#box{
+    background-color: #c02323;
+}
+.heading{
+    color: #c02323;
+}
+button{
+    background-color: greenyellow;
+    color: #5a23c0;
+}
+*{
+    background-color: burlywood;
+}
+#koti{
+    height:200px;
+    width:500px;
+    background-color: rgba(32, 0, 128,0.4);
+    border-radius: 50%;
+}
